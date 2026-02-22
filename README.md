@@ -119,7 +119,7 @@ Isuru.skills.push(...languages, ...frameworks, ...databases);
 
 <p align="center">
 
-  <a href="https://www.linkedin.com/in/akshat-tamrakar">
+  <a href="https://www.linkedin.com/in/akshat-tamrakar](https://www.linkedin.com/in/isuru-ravishan-a366b5353/">
     <img  alt="Linkedin" width="22px" src="https://raw.githubusercontent.com/dev-akshat/archive/main/images/svgs/social_media/linkedin.svg"/>
   &nbsp&nbsp&nbsp&nbsp
   <a href="https://www.hackerrank.com/dev_akshat">
