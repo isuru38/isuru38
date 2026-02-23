@@ -30,7 +30,7 @@
 - 💻 Aspiring Software Engineer  
 - 🌐 Platforms : Web, Desktop  
 - 💡 Currently learning : Java, JavaScript, Web Development  
-- 🔭 Working on : Climate Action Website (Group Project)  
+- 🔭 Working on : NextOra (Group Project)  
 - ⚡ Fun fact : I love coding and solving problems  
 
 <hr/>
@@ -51,9 +51,13 @@
 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="60"/>
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="60"/>
+<img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Github-Dark.svg" width="60"/>
 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="60"/>
+
+<img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Spring-Light.svg" width="60"/>
+
+<img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Postman.svg" width="60"/>
 
 </p>
 
