@@ -59,37 +59,34 @@
 
 <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Postman.svg" width="60"/>
 
+<img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Photoshop.svg" width="60"/>
+
+<img src="https://github.com/Scar1109/skill-icons/blob/main/icons/PHP-Light.svg" width="60"/>
+
+<img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Figma-Light.svg" width="60"/>
+
+<img src="https://github.com/Scar1109/skill-icons/blob/main/icons/NextJS-Light.svg" width="60"/>
+
+<img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Linux-Light.svg" width="60"/>
+
 </p>
 
 <hr/>
 
 <p align="center">
-  Me as a code... 💻
+  🐍 A Snake Eating my Contributions Graph
 </p>
 
-```javascript
-const Isuru = {
-  education: "Software Engineering Student at IIT Sri Lanka",
-
-  languages: ["Java", "Python", "JavaScript", "HTML", "CSS", "PHP"],
-
-  tools: ["Git", "GitHub", "MySQL", "VS Code", "IntelliJ"],
-
-  currentProject: "NextOra",
-
-  goal: "Become a Professional Software Engineer"
-};
-```
+<p align = "center">
+	<img src = "https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt = "Snake Game"/>
+</p>
   <h2 align="center"> Github Statistics 📈 </h2>
   
   <div align="center"> 
      <a href="">
       <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api?username=isuru38&show_icons=true&include_all_commits=true&count_private=true&theme=react&line_height=40" />
     </a>
-    <a href="">
-      <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=isuru38&theme=react&line_height=40&hide=css"/>
-    </a>
-</div
+    
 
 <br/>
 
